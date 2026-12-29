@@ -274,20 +274,13 @@ Shortcut_Cursor_Ini_Combo=0x00
 Shortcut_Cursor_Ini=0x00
 
 Shortcut_Map_Xfr_Combo=1,0x12
+Shortcut_Map_Xfr_Combo=2,0x12
 
-Shortcut_Map_Xfr_Key=1,0x56 ; V
-Shortcut_Map_Xfr_Key=2,0x4D ; M
-Shortcut_Map_Xfr_Key=3,0x47 ; G
-Shortcut_Map_Xfr_Key=4,0x4E ; N
-Shortcut_Map_Xfr_Key=5,0x54 ; T
-Shortcut_Map_Xfr_Key=6,0x46 ; F
+Shortcut_Map_Xfr_Key=1,0x56
+Shortcut_Map_Xfr_Key=2,0x4D
 
-Shortcut_Map_Target=1,UNNT\UNNT_VFR
-Shortcut_Map_Target=2,SMAA\SMAA
-Shortcut_Map_Target=3,Aerodromes\NAMES
-Shortcut_Map_Target=4,VFR\NP
-Shortcut_Map_Target=5,UNNT\TROMBONE_25
-Shortcut_Map_Target=6,FIR\UNNT_FRA
+Shortcut_Map_Target=1,VFR\VFR_KRAS
+Shortcut_Map_Target=2,MSA\MSA
 
 FAST=0
 List_FAST_Header=0
